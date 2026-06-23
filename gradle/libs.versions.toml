@@ -1,16 +1,16 @@
 [versions]
 bluemap = "5.22-fabric"
 bluemap-api = "2.8.0"
-bluemap-custom-skin-server = "2026.6.1"
-ducky-updater = "2026.6.1"
-fabric-api = "0.152.2+26.2"
+bluemap-custom-skin-server = "sNi37Zt2"
+ducky-updater = "2026.3.1"
+fabric-api = "0.145.1+26.1"
 fabric-loader = "0.19.3"
 fabric-loom = "1.17-SNAPSHOT"
 fabric-language-kotlin = "1.13.12+kotlin.2.4.0"
 fabric-tailor = "2.9.1"
 faststats = "0.27.0"
 kotlin = "2.4.0"
-minecraft = "26.2"
+minecraft = "26.1"
 mixinsquared-fabric = "0.3.7-beta.1"
 
 [libraries]

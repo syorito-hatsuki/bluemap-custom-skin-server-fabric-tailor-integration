@@ -35,6 +35,6 @@
     "bluemap-custom-skin-server": "*",
     "fabrictailor": "*",
     "bluemap": "*",
-    "minecraft": ">=26.2"
+    "minecraft": ">=26.1"
   }
 }
