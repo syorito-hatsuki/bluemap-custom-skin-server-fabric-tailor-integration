@@ -1,0 +1,32 @@
+[versions]
+bluemap = "5.22-fabric"
+bluemap-api = "2.8.0"
+bluemap-custom-skin-server = "2026.6.1"
+ducky-updater = "2026.6.1"
+fabric-api = "0.152.2+26.2"
+fabric-loader = "0.19.3"
+fabric-loom = "1.17-SNAPSHOT"
+fabric-language-kotlin = "1.13.12+kotlin.2.4.0"
+fabric-tailor = "2.9.1"
+faststats = "0.27.0"
+kotlin = "2.4.0"
+minecraft = "26.2"
+mixinsquared-fabric = "0.3.7-beta.1"
+
+[libraries]
+bluemap = { module = "maven.modrinth:bluemap", version.ref = "bluemap" }
+bluemap-api = { module = "de.bluecolored:bluemap-api", version.ref = "bluemap-api" }
+bluemap-custom-skin-server = { module = "maven.modrinth:bcss", version.ref = "bluemap-custom-skin-server" }
+ducky-updater = { module = "maven.modrinth:ducky-updater-lib", version.ref = "ducky-updater" }
+fabric-api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric-api" }
+fabric-language-kotlin = { module = "net.fabricmc:fabric-language-kotlin", version.ref = "fabric-language-kotlin" }
+fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }
+fabric-tailor = { module = "maven.modrinth:fabrictailor", version.ref = "fabric-tailor" }
+faststats = { module = "dev.faststats.metrics:fabric", version.ref = "faststats" }
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+mixinsquared-fabric = { module = "com.github.bawnorton.mixinsquared:mixinsquared-fabric", version.ref = "mixinsquared-fabric" }
+
+[plugins]
+fabric-loom = { id = "net.fabricmc.fabric-loom", version.ref = "fabric-loom" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }

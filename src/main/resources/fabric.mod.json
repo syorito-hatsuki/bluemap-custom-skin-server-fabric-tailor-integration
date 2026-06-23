@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "bluemap-custom-skin-server-fabric-tailor-integration",
+  "version": "${version}",
+  "name": "BlueMap Custom Skin Server: Fabric Tailor Integration",
+  "authors": [
+    "Syorito Hatsuki"
+  ],
+  "contact": {
+    "homepage": "https://syorito-hatsuki.dev/"
+  },
+  "license": "MIT Licence",
+  "icon": "assets/bluemap-custom-skin-server-fabric-tailor-integration/icon.png",
+  "environment": "*",
+  "mixins": [
+    "bluemap-custom-skin-server-fabric-tailor-integration.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      {
+        "adapter": "kotlin",
+        "value": "dev.syoritohatsuki.bluemapcustomskinserverfabrictailorintegration.BlueMapCustomSkinServerFabricTailorIntegrationAddon"
+      }
+    ]
+  },
+  "custom": {
+    "duckyupdater": {
+      "modrinthId": "tE1NvNeb"
+    }
+  },
+  "depends": {
+    "fabricloader": ">=${fabricLoader}",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*",
+    "bluemap-custom-skin-server": "*",
+    "fabrictailor": "*",
+    "bluemap": "*",
+    "minecraft": ">=26.2"
+  }
+}

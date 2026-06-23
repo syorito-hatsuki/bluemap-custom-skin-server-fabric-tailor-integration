@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.syoritohatsuki.bluemapcustomskinserverfabrictailorintegration.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "MServerPlayerEntity_TailoredPlayerMixin"
+  ]
+}
