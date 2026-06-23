@@ -12,7 +12,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/syorito-hatsuki/bluemap-custom-skin-server-fabric-tailor-integration">
-    <img src="https://github.com/syorito-hatsuki/bluemap-custom-skin-server-fabric-tailor-integration/blob/26.2/src/main/resources/assets/bluemap_custom_skin_server/icon.png?raw=true" alt="Logo" width="80" height="80">
+    <img src="https://github.com/syorito-hatsuki/bluemap-custom-skin-server-fabric-tailor-integration/blob/26.2/src/main/resources/assets/bluemap-custom-skin-server-fabric-tailor-integration/icon.png?raw=true" alt="Logo" width="80" height="80">
   </a>
 
 <h3 align="center">Bluemap Custom Skin Server: Fabric Tailor Integration</h3>
